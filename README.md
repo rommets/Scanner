@@ -30,7 +30,7 @@ This project demonstrates fundamental concepts in **compiler construction**, inc
 1. Compile the program with a standard C++ compiler:  
    ```bash
    g++ scanner.cpp -o scanner
-````
+   ````
 
 2. Run the executable:
 
